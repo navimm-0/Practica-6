@@ -1,0 +1,17 @@
+# Java build output
+backend/target/
+backend/*.class
+**/*.class
+
+# Dependencies
+frontend/node_modules/
+
+# Frontend build output
+frontend/dist/
+
+# Environment and editor files
+.env
+.env.*
+.vscode/
+.idea/
+*.log
